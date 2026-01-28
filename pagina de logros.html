@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logros de Simón Bolívar - El Libertador</title>
+    <link rel="stylesheet" href="">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #f5f5f5;
+            color: #333;
+            line-height: 1.7;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: #1a1a1a;
+        }
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header con línea horizontal y título */
+        header {
+            padding: 40px 0 20px;
+            text-align: center;
+            border-bottom: 4px solid #c62828;
+        }
+        header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.4rem;
+            color: #555;
+        }
+
+        /* Sección 1: Imagen arriba + texto abajo */
+        .hero-section {
+            padding: 60px 0;
+            text-align: center;
+        }
+        .hero-section img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            margin-bottom: 30px;
+        }
+        .hero-section h2 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+        }
+        .hero-section p {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.2rem;
+            color: #444;
+        }
+
+        /* Sección 2: Cuadro con imagen izquierda, info centro, 4 botones derecha vertical */
+        .main-content {
+            padding: 60px 0;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            margin: 40px 0;
+        }
+        .flex-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            align-items: stretch;
+        }
+        .image-left {
+            flex: 1;
+            min-width: 300px;
+        }
+        .image-left img {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+        }
+        .info-center {
+            flex: 2;
+            min-width: 400px;
+        }
+        .info-center h2 {
+            font-size: 2.4rem;
+            margin-bottom: 25px;
+            color: #c62828;
+        }
+        .buttons-right {
+            flex: 1;
+            min-width: 250px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .btn {
+            background: #c62828;
+            color: white;
+            padding: 18px 25px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-align: center;
+            text-decoration: none;
+            display: block;
+        }
+        .btn:hover {
+            background: #b71c1c;
+            transform: translateX(8px);
+        }
+
+        /* Sección 3: Línea horizontal de 3 cuadros (imagen arriba + info abajo) */
+        .three-grid {
+            padding: 60px 0;
+        }
+        .three-grid h2 {
+            text-align: center;
+            font-size: 2.6rem;
+            margin-bottom: 50px;
+        }
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+            text-align: center;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+        }
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+        .card-content {
+            padding: 20px;
+        }
+        .card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+            color: #c62828;
+        }
+
+        /* Sección final: Imagen izquierda + info derecha */
+        .final-section {
+            padding: 80px 0;
+            background: #fff;
+        }
+        .final-flex {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 60px;
+            align-items: center;
+        }
+        .final-image {
+            flex: 1;
+            min-width: 300px;
+        }
+        .final-image img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        .final-text {
+            flex: 2;
+            min-width: 400px;
+        }
+        .final-text h2 {
+            font-size: 2.6rem;
+            margin-bottom: 25px;
+        }
+
+        footer {
+            background: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 60px;
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 768px) {
+            .flex-container { flex-direction: column; }
+            .buttons-right { flex-direction: row; flex-wrap: wrap; justify-content: center; }
+            .btn { min-width: 45%; }
+            .final-flex { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Logros de Simón Bolívar</h1>
+        <p>El Libertador - Principales hazañas militares y políticas</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Imagen arriba + texto abajo -->
+        <section class="hero-section">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFaIc_kdv-6B0r-sgkyJsadt5agZM4A8cChg&s" alt="Retrato de Simón Bolívar">
+            <h2>El Libertador de América</h2>
+            <p>Simón Bolívar lideró campañas que liberaron a seis naciones del dominio español: Venezuela, Colombia, Ecuador, Panamá, Perú y Bolivia. Con audacia militar y visión política, cruzó los Andes, ganó batallas decisivas y soñó con una América unida.</p>
+        </section>
+
+        <!-- Cuadro principal: imagen izq, info centro, botones der -->
+        <section class="main-content">
+            <div class="flex-container">
+                <div class="image-left">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Batalla_de_Carabobo.png/800px-Batalla_de_Carabobo.png" alt="Batalla de Carabobo">
+                </div>
+                <div class="info-center">
+                    <h2>Campañas y victorias clave</h2>
+                    <p>Bolívar participó en más de 400 combates, destacando por su estrategia en terrenos difíciles. Sus mayores logros incluyen la Campaña Admirable (1813), el cruce de los Andes (1819), la Batalla de Boyacá, Carabobo (1821), Pichincha (1822) y la victoria final en Ayacucho (1824) que selló la independencia del Perú y Alto Perú (Bolivia).</p>
+                    <p>Fundó la Gran Colombia y promovió la unidad latinoamericana en el Congreso de Panamá (1826).</p>
+                </div>
+                <div class="buttons-right">
+                    <a href="#campana-admirable" class="btn">Campaña Admirable (1813)</a>
+                    <a href="#boyaca" class="btn">Batalla de Boyacá (1819)</a>
+                    <a href="#carabobo" class="btn">Batalla de Carabobo (1821)</a>
+                    <a href="#ayacucho" class="btn">Batalla de Ayacucho (1824)</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3 cuadros en horizontal -->
+        <section class="three-grid">
+            <h2>Logros destacados</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Batalla_del_Pantano_de_Vargas_%281819%29_-_por_Luis_Rengifo_%281969%29.jpg/800px-Batalla_del_Pantano_de_Vargas_%281819%29_-_por_Luis_Rengifo_%281969%29.jpg" alt="Pantano de Vargas">
+                    <div class="card-content">
+                        <h3>Pantano de Vargas (1819)</h3>
+                        <p>Victoria heroica antes de Boyacá, donde la Legión Británica y los llaneros fueron clave para romper las líneas realistas.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://lh3.googleusercontent.com/ci/AL18g_RRPJp0GU5lymifOlQD8TUvCM0kAcsOdM9g99iYzkXNaPeg_EWp7iSPXjRm0tmd3nlSSxbSk42w=s1200" alt="Cruce de los Andes">
+                    <div class="card-content">
+                        <h3>Cruce de los Andes (1819)</h3>
+                        <p>Hazaña épica: atravesó los Andes con 3.000 hombres en condiciones extremas para sorprender al enemigo en Nueva Granada.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://colombia.co/sites/default/files/marca-pais/media/images/batalla-en-boyaca.webp" alt="Batalla de Boyacá">
+                    <div class="card-content">
+                        <h3>Batalla de Boyacá (1819)</h3>
+                        <p>Triunfo decisivo que liberó Nueva Granada (Colombia) y permitió la creación de la Gran Colombia.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Imagen izquierda + texto derecha -->
+        <section class="final-section">
+            <div class="final-flex">
+                <div class="final-image">
+                    <img src="data:image/jpeg;base64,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" alt="Simón Bolívar retrato">
+                </div>
+                <div class="final-text">
+                    <h2>Legado eterno</h2>
+                    <p>A pesar de las divisiones que fragmentaron la Gran Colombia, el legado de Bolívar como símbolo de libertad y unidad latinoamericana perdura. Sus victorias no solo liberaron territorios, sino que inspiraron movimientos independentistas en todo el continente. "He arado en el mar", dijo al final de su vida, pero su siembra de independencia florece hasta hoy.</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Página de Logros de Simón Bolívar | Creada por Justin con Grok – xAI | Enero 2026</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simón Bolívar - El Libertador</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;500&display=swap">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+        h1, h2 {
+            font-family: 'Playfair Display', serif;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Sección superior: imagen pequeña a la izquierda + texto al lado */
+        .intro {
+            padding: 60px 0;
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+        .intro img {
+            width: 220px;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+        .intro-text {
+            flex: 1;
+            min-width: 300px;
+        }
+        .intro h1 {
+            font-size: 3.2rem;
+            margin-bottom: 15px;
+        }
+        .intro p {
+            font-size: 1.3rem;
+            color: #555;
+        }
+
+        /* 6 cuadros en 2 filas de 3 */
+        .achievements {
+            padding: 60px 0;
+            background: white;
+        }
+        .achievements h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: #1a1a1a;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        .card {
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+            text-align: center;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+        }
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        .card-content {
+            padding: 20px;
+        }
+        .card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            color: #c62828;
+        }
+        .card p {
+            font-size: 1rem;
+            color: #666;
+        }
+
+        /* Imagen grande central */
+        .hero-image {
+            padding: 60px 0;
+            text-align: center;
+            background: #eee;
+        }
+        .hero-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 16px;
+            box-shadow: 0 12px 40px rgba(0,0,0,0.2);
+        }
+
+        /* Sección final: texto a la izquierda + imagen a la derecha */
+        .final-section {
+            padding: 80px 0;
+            background: white;
+        }
+        .final-content {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+        .final-text {
+            flex: 2;
+            min-width: 400px;
+        }
+        .final-text h2 {
+            font-size: 2.6rem;
+            margin-bottom: 25px;
+        }
+        .final-image {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+        }
+        .final-image img {
+            width: 100%;
+            max-width: 450px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        footer {
+            background: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 768px) {
+            .intro { flex-direction: column; text-align: center; }
+            .final-content { flex-direction: column-reverse; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Imagen pequeña al lado + texto -->
+        <section class="intro">
+            <img src="https://static01.nyt.com/images/2016/01/13/world/13VENBLOG-7A/13VENBLOG-7A-master768.jpg" alt="Retrato joven de Simón Bolívar">
+            <div class="intro-text">
+                <h1>Simón Bolívar</h1>
+                <p>El Libertador de América (1783-1830)</p>
+                <p>Militar y político venezolano que lideró la independencia de varios países sudamericanos del Imperio Español. Conocido como "El Libertador", su visión de unidad continental marcó la historia de América Latina.</p>
+            </div>
+        </section>
+
+        <!-- 6 cuadros en 2 filas de 3 -->
+        <section class="achievements">
+            <h2>Principales logros</h2>
+            <div class="grid">
+                <div class="card">
+                    <img src="https://m.media-amazon.com/images/I/71McZ2U0A2L.jpg_BO30,255,255,255_UF750,750_SR1910,1000,0,C_QL100_.jpg" alt="Cruzando los Andes">
+                    <div class="card-content">
+                        <h3>1819 - Cruce de los Andes</h3>
+                        <p>Lideró una épica travesía para liberar Nueva Granada (hoy Colombia) en la Campaña Libertadora.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Batalla_de_Carabobo.png/250px-Batalla_de_Carabobo.png" alt="Batalla de Carabobo">
+                    <div class="card-content">
+                        <h3>1821 - Batalla de Carabobo</h3>
+                        <p>Victoria decisiva que aseguró la independencia definitiva de Venezuela.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://www.historynet.com/wp-content/uploads/image/2013/MHQ/Spring%202013/FEATURES/Bolivar_lg.jpg" alt="Batalla">
+                    <div class="card-content">
+                        <h3>1813 - Campaña Admirable</h3>
+                        <p>Reconquista rápida de Venezuela occidental contra los realistas.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/0/0a/BatallaCarabobo02.JPG" alt="Carabobo">
+                    <div class="card-content">
+                        <h3>1822 - Entrevista de Guayaquil</h3>
+                        <p>Reunión con San Martín para coordinar la independencia del Perú.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://cdn.britannica.com/70/7670-050-79CABFED/division-Gran-Colombia.jpg?w=400&h=225&c=crop" alt="Gran Colombia">
+                    <div class="card-content">
+                        <h3>1819-1830 - Gran Colombia</h3>
+                        <p>Fundó y presidió la república que unía Venezuela, Colombia, Ecuador y Panamá.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/52/Gran_Colombia_map.jpg" alt="Mapa Gran Colombia">
+                    <div class="card-content">
+                        <h3>1824 - Batalla de Ayacucho</h3>
+                        <p>Victoria final en Perú que selló la independencia de Sudamérica española.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Imagen grande de él -->
+        <section class="hero-image">
+            <img src="https://www.mediastorehouse.com/p/690/portrait-simon-bolivar-1783-1830-38351548.jpg.webp" alt="Retrato icónico de Simón Bolívar">
+        </section>
+
+        <!-- Texto a la izquierda + imagen a la derecha -->
+        <section class="final-section">
+            <div class="final-content">
+                <div class="final-text">
+                    <h2>Su legado eterno</h2>
+                    <p>Simón Bolívar dedicó su vida a la causa de la libertad americana. A pesar de las divisiones políticas que fragmentaron sus sueños de unidad, su figura permanece como símbolo de independencia, valentía y visión continental.</p>
+                    <p>Nacido en Caracas en 1783, huérfano joven y educado en las ideas ilustradas, juró en el Monte Sacro liberar su patria. Tras innumerables batallas, exilios y victorias, murió en Santa Marta en 1830, pero su ideal de una América libre y unida inspira hasta hoy.</p>
+                    <p>"He arado en el mar" fueron sus últimas palabras, reflejando la frustración por las divisiones, pero su obra transformó un continente.</p>
+                </div>
+                <div class="final-image">
+                    <img src="https://www.meisterdrucke.us/kunstwerke/1260px/Arturo_Michelena_-_Simon_Bolivar_honoring_the_flag_after_Battle_of_Carabobo_June_24_-_%28MeisterDrucke-1543056%29.jpg" alt="Simón Bolívar honrando la bandera tras Carabobo">
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Biografía de Simón Bolívar | Creado por Justin con ayuda de Grok</p>
+    </footer>
+
+</body>
+</html>
